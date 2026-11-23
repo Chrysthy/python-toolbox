@@ -6,7 +6,15 @@ print('=== Password Generator ===')
 
 characters = ''
 password = ''
+
 num_characters = int(input('Quantos caracteres deseja na senha? ').strip())
+
+while num_characters <= 0:
+    print('Digite um número válido: ')
+    num_characters = int(input('Quantos caracteres deseja na senha? ').strip())
+   
+
+
 include_lowercase = input('Incluir letras minúsculas? (s/n) ').strip().lower()
 include_uppercase = input('Incluir letras maiúsculas? (s/n) ').strip().lower()
 include_numbers = input('Incluir números? (s/n) ').strip().lower()
