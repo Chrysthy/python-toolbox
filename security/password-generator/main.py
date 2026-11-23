@@ -18,10 +18,45 @@ while num_characters <= 0:
         print('Digite um número válido!')
 
 
-include_lowercase = input('Incluir letras minúsculas? (s/n) ').strip().lower()
-include_uppercase = input('Incluir letras maiúsculas? (s/n) ').strip().lower()
-include_numbers = input('Incluir números? (s/n) ').strip().lower()
-include_symbols = input('Incluir símbolos? (s/n) ').strip().lower()
+
+while True:
+    include_lowercase = input('Incluir letras minúsculas? (s/n) ').strip().lower()
+
+    if include_lowercase in ('s', 'n'):
+        break
+    
+    else:
+        print('Resposta inválida. Digite s ou n. ')
+
+
+while True:
+    include_uppercase = input('Incluir letras maiúsculas? (s/n) ').strip().lower()
+
+    if include_uppercase in ('s', 'n'):
+        break
+    
+    else:
+        print('Resposta inválida. Digite s ou n. ')
+
+
+while True:
+    include_numbers = input('Incluir números? (s/n) ').strip().lower()
+
+    if include_numbers in ('s', 'n'):
+        break
+    
+    else:
+        print('Resposta inválida. Digite s ou n. ')
+
+
+while True:
+    include_symbols = input('Incluir símbolos? (s/n) ').strip().lower()
+
+    if include_symbols in ('s', 'n'):
+        break
+
+    else:
+        print('Resposta inválida. Digite s ou n. ')
 
 
 
