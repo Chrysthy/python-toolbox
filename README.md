@@ -2,6 +2,10 @@
 
 <p align="center">A growing collection of practical Python projects, useful tools, automation scripts, and experiments built to explore Python's capabilities and improve programming skills through hands-on learning.</p>
 
+<p align="center">
+  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=c920c9&labelColor=000000">
+</p>
+
 <p align="center">  
   <a href="#-technologies">Technologies</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#-features">Features</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
