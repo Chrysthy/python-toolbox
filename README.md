@@ -14,3 +14,12 @@
   <a href="#-contributing">Contributing</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#support">Support</a>  
 </p>
+
+<br>
+
+## 🛠 Technologies
+
+- Python
+- Git e GitHub
+
+<br>
