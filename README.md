@@ -24,7 +24,17 @@
 
 <br>
 
+## ✨ Features
+
+- Practical and independent Python projects.
+- Useful tools for everyday tasks.
+- Automation scripts and productivity tools.
+- Exploration of Python libraries and frameworks.
+- Progressive learning through hands-on development.
+- Individual project documentation.
+
 <br>
+
 
 ## 📜 License
 
