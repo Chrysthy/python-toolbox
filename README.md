@@ -35,6 +35,86 @@
 
 <br>
 
+## 📂 Projects
+
+Explore the collection of Python projects organized by category.
+
+
+### 🧰 Utilities
+
+Practical tools designed to simplify everyday tasks.
+
+- [QR Code Generator](./utilities/qr-code-generator/) — Generate and customize QR codes.
+
+<br>
+
+### 🔐 Security
+
+Tools focused on security, password management, and data protection.
+
+- [Password Generator](./security/password-generator/) — Generate random passwords.
+
+<br>
+
+### ⚙️ Automation
+
+Scripts and tools designed to automate repetitive tasks and improve productivity.
+
+
+<br>
+
+### 🎬 Multimedia
+
+Tools for processing, editing, and converting images, videos, and audio.
+
+
+<br>
+
+### 🤖 Artificial Intelligence
+
+Projects exploring artificial intelligence, conversational systems, and intelligent automation.
+
+- [Chatbot](./artificial-intelligence/chatbot/) — Create an interactive conversational application using Python.
+
+
+<br>
+
+### 🖥️ Desktop Applications
+
+Python applications with graphical user interfaces for everyday use.
+
+
+<br>
+
+### 🌐 Web Applications
+
+Interactive web applications built with Python.
+
+
+<br>
+
+### 📊 Data Analysis
+
+Projects focused on data processing, analysis, and visualization.
+
+
+<br>
+
+### 🔗 API Integrations
+
+Projects focused on connecting applications and external services through APIs.
+
+
+<br>
+
+### 🎮 Games
+
+Interactive games and creative experiments built with Python.
+
+
+
+<br>
+
 
 ## 📜 License
 
